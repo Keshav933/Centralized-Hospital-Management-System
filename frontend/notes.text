@@ -1,0 +1,9 @@
+terminal 1:
+npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch
+
+second terminal 2:
+npm run start
+
+
+
+
